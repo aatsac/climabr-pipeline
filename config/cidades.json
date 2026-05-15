@@ -1,0 +1,210 @@
+[
+    {
+        "nome": "Brasília",
+        "estado": "Distrito Federal",
+        "latitude": -15.79,
+        "longitude": -47.88,
+        "regiao": "Centro-Oeste",
+        "ativo": true
+    },
+    {
+        "nome": "Goiânia",
+        "estado": "Goiás",
+        "latitude": -16.68,
+        "longitude": -49.26,
+        "regiao": "Centro-Oeste",
+        "ativo": true
+    },
+    {
+        "nome": "Cuiabá",
+        "estado": "Mato Grosso",
+        "latitude": -15.6,
+        "longitude": -56.1,
+        "regiao": "Centro-Oeste",
+        "ativo": true
+    },
+    {
+        "nome": "Campo Grande",
+        "estado": "Mato Grosso do Sul",
+        "latitude": -20.44,
+        "longitude": -54.64,
+        "regiao": "Centro-Oeste",
+        "ativo": true
+    },
+    {
+        "nome": "Curitiba",
+        "estado": "Paraná",
+        "latitude": -25.43,
+        "longitude": -49.27,
+        "regiao": "Sul",
+        "ativo": true
+    },
+    {
+        "nome": "Florianópolis",
+        "estado": "Santa Catarina",
+        "latitude": -27.6,
+        "longitude": -48.55,
+        "regiao": "Sul",
+        "ativo": true
+    },
+    {
+        "nome": "Porto Alegre",
+        "estado": "Rio Grande do Sul",
+        "latitude": -30.03,
+        "longitude": -51.22,
+        "regiao": "Sul",
+        "ativo": true
+    },
+    {
+        "nome": "São Paulo",
+        "estado": "São Paulo",
+        "latitude": -23.55,
+        "longitude": -46.63,
+        "regiao": "Sudeste",
+        "ativo": true
+    },
+    {
+        "nome": "Rio de Janeiro",
+        "estado": "Rio de Janeiro",
+        "latitude": -22.9,
+        "longitude": -43.2,
+        "regiao": "Sudeste",
+        "ativo": true
+    },
+    {
+        "nome": "Belo Horizonte",
+        "estado": "Minas Gerais",
+        "latitude": -19.92,
+        "longitude": -43.94,
+        "regiao": "Sudeste",
+        "ativo": true
+    },
+    {
+        "nome": "Vitória",
+        "estado": "Espírito Santo",
+        "latitude": -20.32,
+        "longitude": -40.34,
+        "regiao": "Sudeste",
+        "ativo": true
+    },
+    {
+        "nome": "Salvador",
+        "estado": "Bahia",
+        "latitude": -12.97,
+        "longitude": -38.5,
+        "regiao": "Nordeste",
+        "ativo": true
+    },
+    {
+        "nome": "Recife",
+        "estado": "Pernambuco",
+        "latitude": -8.05,
+        "longitude": -34.88,
+        "regiao": "Nordeste",
+        "ativo": true
+    },
+    {
+        "nome": "Fortaleza",
+        "estado": "Ceará",
+        "latitude": -3.73,
+        "longitude": -38.54,
+        "regiao": "Nordeste",
+        "ativo": true
+    },
+    {
+        "nome": "Natal",
+        "estado": "Rio Grande do Norte",
+        "latitude": -5.79,
+        "longitude": -35.21,
+        "regiao": "Nordeste",
+        "ativo": true
+    },
+    {
+        "nome": "João Pessoa",
+        "estado": "Paraíba",
+        "latitude": -7.12,
+        "longitude": -34.86,
+        "regiao": "Nordeste",
+        "ativo": true
+    },
+    {
+        "nome": "Maceió",
+        "estado": "Alagoas",
+        "latitude": -9.66,
+        "longitude": -35.73,
+        "regiao": "Nordeste",
+        "ativo": true
+    },
+    {
+        "nome": "Teresina",
+        "estado": "Piauí",
+        "latitude": -5.09,
+        "longitude": -42.8,
+        "regiao": "Nordeste",
+        "ativo": true
+    },
+    {
+        "nome": "São Luís",
+        "estado": "Maranhão",
+        "latitude": -2.89,
+        "longitude": -44.3,
+        "regiao": "Nordeste",
+        "ativo": true
+    },
+    {
+        "nome": "Palmas",
+        "estado": "Tocantins",
+        "latitude": -10.21,
+        "longitude": -48.32,
+        "regiao": "Norte",
+        "ativo": true
+    },
+    {
+        "nome": "Manaus",
+        "estado": "Amazonas",
+        "latitude": -3.12,
+        "longitude": -60.02,
+        "regiao": "Norte",
+        "ativo": true
+    },
+    {
+        "nome": "Rio Branco",
+        "estado": "Acre",
+        "latitude": -9.97,
+        "longitude": -67.81,
+        "regiao": "Norte",
+        "ativo": true
+    },
+    {
+        "nome": "Porto Velho",
+        "estado": "Rondônia",
+        "latitude": -8.76,
+        "longitude": -63.9,
+        "regiao": "Norte",
+        "ativo": true
+    },
+    {
+        "nome": "Boa Vista",
+        "estado": "Roraima",
+        "latitude": 2.82,
+        "longitude": -60.67,
+        "regiao": "Norte",
+        "ativo": true
+    },
+    {
+        "nome": "Macapá",
+        "estado": "Amapá",
+        "latitude": 0.35,
+        "longitude": -51.07,
+        "regiao": "Norte",
+        "ativo": true
+    },
+    {
+        "nome": "Belém",
+        "estado": "Pará",
+        "latitude": -1.46,
+        "longitude": -48.5,
+        "regiao": "Norte",
+        "ativo": true
+    }
+]

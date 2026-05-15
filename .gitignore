@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+
+# Dados gerados pelo pipeline
+data/
+logs/
+plugins/
+
+# Ambiente
+.env
+
+# Docker volumes
+postgres-data/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
